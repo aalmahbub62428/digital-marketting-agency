@@ -4,7 +4,7 @@ import Link from "next/link";
 import { AnimatePresence, motion, useMotionValue, useSpring, useTransform } from "motion/react";
 import type { Content, HeroPost } from "@/lib/types";
 import { compact, media } from "@/lib/utils";
-import { Arrow, Heart } from "./ui";
+import { Arrow, Check, Heart } from "./ui";
 
 type Burst = { id: number; x: number; drift: number };
 const MLink = motion.create(Link);
@@ -86,8 +86,8 @@ export default function Hero({ data }: { data: Content }) {
             </div>
           ))}
         </div>
-        <motion.div drag dragSnapToOrigin className="sticker s1" initial={{ scale: 0 }} animate={{ scale: 1, rotate: -9 }} transition={{ delay: 0.7, type: "spring" }}><Heart /> New follower</motion.div>
-        <motion.div drag dragSnapToOrigin className="sticker s2" initial={{ scale: 0 }} animate={{ scale: 1, rotate: 7 }} transition={{ delay: 1.1, type: "spring" }}>“Price please?”</motion.div>
+        <motion.div drag dragSnapToOrigin className="sticker s1" initial={{ scale: 0 }} animate={{ scale: 1, rotate: -9 }} transition={{ delay: 0.7, type: "spring" }}><Check /> New lead</motion.div>
+        <motion.div drag dragSnapToOrigin className="sticker s2" initial={{ scale: 0 }} animate={{ scale: 1, rotate: 7 }} transition={{ delay: 1.1, type: "spring" }}>#1 on Google</motion.div>
       </motion.div>
     </section>
   );
