@@ -1,0 +1,32 @@
+type Row = { id: number };
+export type Tone = "pink" | "yellow" | "mint" | "blue";
+export type SectionMeta = { key: string; title: string; subtitle: string };
+export type PageMeta = Row & { slug: string; eyebrow: string; title: string; subtitle: string; seo_title: string; seo_description: string };
+export type HeroPost = Row & { handle: string; platform: string; caption: string; likes: number; comments: number; image: string; color: Tone };
+export type Logo = Row & { name: string; image: string };
+export type Stat = Row & { value: number; prefix: string; suffix: string; label: string; note: string };
+export type Problem = Row & { question: string; cause: string; fix: string; service: string; service_slug: string; proof_value: string; proof_label: string };
+export type Service = Row & { slug: string; title: string; category: string; tagline: string; summary: string; deliverables: string; overview: string; benefits: string; process: string; faq: string; price_from: string; icon: string; image: string };
+export type Industry = Row & { slug: string; title: string; summary: string; overview: string; challenges: string; playbook: string; service_slugs: string; icon: string; image: string };
+export type Plan = Row & { grp: string; name: string; price: string; period: string; tagline: string; features: string; badge: string; highlight: "Yes" | "No"; cta: string };
+export type CaseStudy = Row & { slug: string; client: string; industry: string; title: string; summary: string; challenge: string; approach: string; results: string; metric1_value: string; metric1_label: string; metric2_value: string; metric2_label: string; image: string; color: Tone };
+export type Step = Row & { title: string; detail: string; duration: string };
+export type Channel = Row & { name: string; cost_per_1000: number; engagement_rate: number; click_rate: number };
+export type Duty = Row & { stage: string; we_do: string; you_do: string };
+export type Feature = Row & { title: string; detail: string };
+export type Member = Row & { name: string; role: string; image: string; profile_url: string };
+export type Testimonial = Row & { quote: string; name: string; company: string; rating: number; image: string };
+export type Post = Row & { slug: string; title: string; category: string; excerpt: string; body: string; published: string; image: string };
+export type Faq = Row & { topic: "General" | "Pricing"; question: string; answer: string };
+
+export type Content = {
+  settings: Record<string, string>;
+  sections: SectionMeta[];
+  nav_links: (Row & { label: string; href: string })[];
+  pages: PageMeta[];
+  hero_posts: HeroPost[]; logos: Logo[]; stats: Stat[]; problems: Problem[]; services: Service[]; industries: Industry[]; plans: Plan[];
+  cases: CaseStudy[]; steps: Step[]; channels: Channel[]; duties: Duty[]; features: Feature[];
+  team: Member[]; testimonials: Testimonial[]; posts: Post[]; faqs: Faq[];
+  budgets: (Row & { label: string })[];
+  socials: (Row & { name: string; url: string })[];
+};

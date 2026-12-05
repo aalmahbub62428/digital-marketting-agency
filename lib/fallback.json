@@ -1,0 +1,1250 @@
+{
+    "settings": {
+        "about_mission": "Help growing brands turn attention into customers, with plain reporting and no hidden work.",
+        "about_story": "We started with one belief: a social page should earn its place in the business, not just collect likes. So we built a team that plans, shoots, posts, replies and measures in one loop.\n\nOver time clients asked for more than posting. They wanted ads that convert, a website that loads fast, search traffic that keeps coming. We added each service the same way, only when we could do it properly and report on it honestly.\n\nToday social media marketing is still the heart of our work. Everything else exists to make those pages sell more.",
+        "announcement": "Now booking new brands for next quarter",
+        "announcement_cta": "Get a free audit",
+        "brand_name": "Loudloop",
+        "budget_max": "500000",
+        "budget_min": "10000",
+        "budget_start": "80000",
+        "color_ink": "#140F45",
+        "color_mint": "#41E2A6",
+        "color_pink": "#FF4D8D",
+        "color_primary": "#3A2BE8",
+        "color_yellow": "#FFCB3D",
+        "contact_address": "Dhaka, Bangladesh",
+        "contact_email": "hello@example.com",
+        "contact_hours": "Sat to Thu, 10:00 to 19:00",
+        "contact_phone": "+880 1XXX-XXXXXX",
+        "cta_button": "Book free audit",
+        "cta_text": "Get a free 30 minute audit. We will show you the biggest gaps in your social and digital marketing, with no obligation.",
+        "cta_title": "Ready to grow your brand?",
+        "currency": "৳",
+        "demo_notice": "Sample content: names, numbers, prices and reviews on this site are placeholders.",
+        "footer_cta": "Start a project",
+        "footer_text": "A social-first marketing team for brands that want to be talked about.",
+        "form_success": "Request sent. We will reply by email.",
+        "hero_cta": "Book a free call",
+        "hero_cta2": "Explore services",
+        "hero_proof": "Free 30 minute audit, no contract needed",
+        "hero_subtitle": "Social media marketing is what we do best. Around it sit ads, search, video, design and web, all run by one team so nothing gets lost between agencies.",
+        "hero_title": "Make them stop scrolling for",
+        "hero_words": "your brand, your story, your launch, your offer",
+        "logo": "",
+        "nav_cta": "Get a proposal",
+        "planner_note": "A rough estimate from average rates. Real results depend on creative, audience and season.",
+        "pricing_note": "Sample prices. Ad spend is paid to the platform and is not part of the fee. Every plan can be adjusted to your goals.",
+        "seo_description": "Social media marketing first, backed by ads, SEO, video, design and web. One team, tracked results.",
+        "seo_title": "Loudloop | Social media and digital marketing agency",
+        "whatsapp": ""
+    },
+    "sections": [
+        {
+            "key": "logos",
+            "title": "Teams we work with",
+            "subtitle": ""
+        },
+        {
+            "key": "services",
+            "title": "Social media first. Everything else to match.",
+            "subtitle": "Filter by the kind of help you are looking for. Every service has its own page."
+        },
+        {
+            "key": "stats",
+            "title": "What changes after we take over",
+            "subtitle": "Sample figures. Put your own measured results here."
+        },
+        {
+            "key": "problems",
+            "title": "What is not working right now?",
+            "subtitle": "Pick the closest one. You will see the usual cause and how we fix it."
+        },
+        {
+            "key": "industries",
+            "title": "Playbooks for your industry",
+            "subtitle": "We have worked out what moves the needle in each of these. Pick yours."
+        },
+        {
+            "key": "cases",
+            "title": "Work that moved the numbers",
+            "subtitle": "Sample case studies showing how your results will appear."
+        },
+        {
+            "key": "steps",
+            "title": "From first call to monthly growth",
+            "subtitle": "Four stages, each with a clear output."
+        },
+        {
+            "key": "pricing",
+            "title": "Simple plans, no surprises",
+            "subtitle": "Start small, add services when they earn their place."
+        },
+        {
+            "key": "channels",
+            "title": "Plan your ad budget",
+            "subtitle": "Move the slider and compare channels."
+        },
+        {
+            "key": "duties",
+            "title": "What we handle and what stays with you",
+            "subtitle": "No surprises after you sign."
+        },
+        {
+            "key": "features",
+            "title": "Why brands stay with us",
+            "subtitle": ""
+        },
+        {
+            "key": "team",
+            "title": "The people behind your pages",
+            "subtitle": ""
+        },
+        {
+            "key": "testimonials",
+            "title": "What clients say",
+            "subtitle": "Placeholder reviews. Add real ones with permission."
+        },
+        {
+            "key": "posts",
+            "title": "Fresh from our notebook",
+            "subtitle": ""
+        },
+        {
+            "key": "faqs",
+            "title": "Questions before you reach out",
+            "subtitle": ""
+        },
+        {
+            "key": "contact",
+            "title": "Tell us where you want to grow",
+            "subtitle": "Three short steps. Contact details come last."
+        }
+    ],
+    "nav_links": [
+        {
+            "id": 1,
+            "label": "Services",
+            "href": "/services"
+        },
+        {
+            "id": 2,
+            "label": "Industries",
+            "href": "/industries"
+        },
+        {
+            "id": 3,
+            "label": "Case studies",
+            "href": "/case-studies"
+        },
+        {
+            "id": 4,
+            "label": "Pricing",
+            "href": "/pricing"
+        },
+        {
+            "id": 5,
+            "label": "About",
+            "href": "/about"
+        },
+        {
+            "id": 6,
+            "label": "Blog",
+            "href": "/blog"
+        }
+    ],
+    "pages": [
+        {
+            "id": 1,
+            "slug": "services",
+            "eyebrow": "What we do",
+            "title": "Services built around social media",
+            "subtitle": "Social media marketing is our core. These are the services that sit around it, so your brand gets one plan instead of five agencies.",
+            "seo_title": "Services | Social media and digital marketing",
+            "seo_description": "Social media marketing, paid ads, SEO, video, design, web development and more from one team."
+        },
+        {
+            "id": 2,
+            "slug": "industries",
+            "eyebrow": "Who we help",
+            "title": "Industries we know well",
+            "subtitle": "Each industry buys differently. See how we plan, create and advertise for yours.",
+            "seo_title": "Industries | Marketing playbooks",
+            "seo_description": "Digital marketing playbooks for e-commerce, real estate, healthcare, education, restaurants and more."
+        },
+        {
+            "id": 3,
+            "slug": "pricing",
+            "eyebrow": "Pricing",
+            "title": "Plans that grow with you",
+            "subtitle": "Pick a starting point. We adjust the scope to your goal, budget and the stage your brand is in.",
+            "seo_title": "Pricing | Marketing plans",
+            "seo_description": "Clear monthly plans for social media, paid ads and web. Sample prices, edit from the admin panel."
+        },
+        {
+            "id": 4,
+            "slug": "case-studies",
+            "eyebrow": "Our work",
+            "title": "Results, not reach",
+            "subtitle": "A closer look at what we did, how we did it and what changed. Sample stories showing how yours will look.",
+            "seo_title": "Case studies | Results",
+            "seo_description": "Case studies from social media, paid ads and web projects with the numbers that mattered."
+        },
+        {
+            "id": 5,
+            "slug": "about",
+            "eyebrow": "About us",
+            "title": "A team that treats your page like a shop window",
+            "subtitle": "We plan, create and measure social and digital marketing for brands that want customers, not just followers.",
+            "seo_title": "About us",
+            "seo_description": "Who we are, how we work and what we believe about social and digital marketing."
+        },
+        {
+            "id": 6,
+            "slug": "blog",
+            "eyebrow": "Insights",
+            "title": "Notes on growing with social and digital",
+            "subtitle": "Practical guides from the team. Short, specific and written to be used.",
+            "seo_title": "Blog | Marketing insights",
+            "seo_description": "Practical social media, ads and SEO guides for growing brands."
+        },
+        {
+            "id": 7,
+            "slug": "contact",
+            "eyebrow": "Contact",
+            "title": "Let us talk about your growth",
+            "subtitle": "Tell us what you need. A senior strategist replies within one working day.",
+            "seo_title": "Contact us",
+            "seo_description": "Book a free audit or send your project details. We reply within one working day."
+        },
+        {
+            "id": 8,
+            "slug": "faq",
+            "eyebrow": "FAQ",
+            "title": "Answers before you ask",
+            "subtitle": "The questions we hear most before a project starts.",
+            "seo_title": "FAQ",
+            "seo_description": "Answers about services, pricing, timelines, reporting and working with us."
+        }
+    ],
+    "hero_posts": [
+        {
+            "id": 1,
+            "handle": "yourbrand",
+            "platform": "Instagram",
+            "caption": "Launch day. The first batch is live.",
+            "likes": 12840,
+            "comments": 386,
+            "image": "",
+            "color": "pink"
+        },
+        {
+            "id": 2,
+            "handle": "yourcafe",
+            "platform": "TikTok",
+            "caption": "POV: the queue before we even open",
+            "likes": 48200,
+            "comments": 1204,
+            "image": "",
+            "color": "yellow"
+        },
+        {
+            "id": 3,
+            "handle": "yourstore",
+            "platform": "Facebook",
+            "caption": "Weekend offer, explained in 15 seconds",
+            "likes": 7360,
+            "comments": 219,
+            "image": "",
+            "color": "mint"
+        },
+        {
+            "id": 4,
+            "handle": "yourstudio",
+            "platform": "LinkedIn",
+            "caption": "What 90 days of consistent posting taught us",
+            "likes": 3120,
+            "comments": 147,
+            "image": "",
+            "color": "blue"
+        }
+    ],
+    "logos": [
+        {
+            "id": 1,
+            "name": "Demo Brand A",
+            "image": ""
+        },
+        {
+            "id": 2,
+            "name": "Sample Foods",
+            "image": ""
+        },
+        {
+            "id": 3,
+            "name": "Test Retail",
+            "image": ""
+        },
+        {
+            "id": 4,
+            "name": "Example Tech",
+            "image": ""
+        },
+        {
+            "id": 5,
+            "name": "Mock Fashion",
+            "image": ""
+        },
+        {
+            "id": 6,
+            "name": "Placeholder Bank",
+            "image": ""
+        },
+        {
+            "id": 7,
+            "name": "Demo Travel",
+            "image": ""
+        }
+    ],
+    "stats": [
+        {
+            "id": 1,
+            "value": 180,
+            "prefix": "+",
+            "suffix": "%",
+            "label": "Reach",
+            "note": "average lift in 6 months (sample)"
+        },
+        {
+            "id": 2,
+            "value": 3.2,
+            "prefix": "",
+            "suffix": "x",
+            "label": "Engagement",
+            "note": "compared with the starting month (sample)"
+        },
+        {
+            "id": 3,
+            "value": 42,
+            "prefix": "-",
+            "suffix": "%",
+            "label": "Cost per lead",
+            "note": "after creative testing (sample)"
+        },
+        {
+            "id": 4,
+            "value": 24,
+            "prefix": "",
+            "suffix": "h",
+            "label": "Reply window",
+            "note": "for comments and messages (sample)"
+        }
+    ],
+    "problems": [
+        {
+            "id": 1,
+            "question": "Posts get likes but no sales",
+            "cause": "Content is made for applause. There is no offer, no path to buy and no tracking.",
+            "fix": "We map each post to a step in the buying journey, add tracking and retarget warm viewers.",
+            "service": "Social media marketing",
+            "service_slug": "social-media-marketing",
+            "proof_value": "2.4x",
+            "proof_label": "return on ad spend, sample"
+        },
+        {
+            "id": 2,
+            "question": "Ads burn money with little to show",
+            "cause": "Broad targeting, one creative and no learning loop between spend and sales.",
+            "fix": "Structured tests, creative rotation and weekly budget moves toward what sells.",
+            "service": "Facebook and Instagram ads",
+            "service_slug": "facebook-ads",
+            "proof_value": "-42%",
+            "proof_label": "cost per lead, sample"
+        },
+        {
+            "id": 3,
+            "question": "Content looks like everyone else",
+            "cause": "Stock templates and trends copied a week late.",
+            "fix": "Monthly shoot days and a visual style that is recognisably yours.",
+            "service": "Video and reels",
+            "service_slug": "video-production",
+            "proof_value": "12",
+            "proof_label": "short videos a month, sample"
+        },
+        {
+            "id": 4,
+            "question": "Nobody finds us on Google",
+            "cause": "No keyword plan, thin pages and a slow site.",
+            "fix": "Keyword map, fixed technical issues and pages written for the searches that buy.",
+            "service": "SEO",
+            "service_slug": "seo",
+            "proof_value": "+120%",
+            "proof_label": "organic visits, sample"
+        },
+        {
+            "id": 5,
+            "question": "Our website does not convert",
+            "cause": "Slow load, unclear offer and a form nobody wants to fill in.",
+            "fix": "A faster page, a sharper offer and tracking on every step.",
+            "service": "Web development",
+            "service_slug": "web-development",
+            "proof_value": "3.1x",
+            "proof_label": "enquiry rate, sample"
+        }
+    ],
+    "services": [
+        {
+            "id": 1,
+            "slug": "social-media-marketing",
+            "title": "Social media marketing",
+            "category": "Social",
+            "tagline": "Pages people follow, trust and buy from",
+            "summary": "Strategy, content, posting and community care for Facebook, Instagram, TikTok, LinkedIn and YouTube.",
+            "deliverables": "Platform and audience strategy\nMonthly content calendar\nPosts, reels and stories\nDaily community replies",
+            "overview": "Social media marketing is the core of what we do. We start with who you want to reach and what you want them to do, then build a content system that keeps showing up in the right feed with the right message.\n\nYou get one team for planning, shooting, designing, writing, scheduling and replying. Each month ends with a report that connects posts to enquiries and sales, not just likes.",
+            "benefits": "One plan for every platform|Pillars, formats and posting rhythm agreed before anything goes live.\nContent in your voice|Bangla and English captions that sound like your brand, not a template.\nFast approvals|Preview the whole month in one sitting, change what you want.\nReports you can use|Each report ends with what to keep, stop and try next.",
+            "process": "Audit|We review your pages, competitors and past results.\nPlan|Goals, content pillars and a monthly calendar.\nCreate and publish|Shoot, design, write, schedule and reply.\nReview|Monthly numbers and the next test.",
+            "faq": "How often will you post?|It depends on the plan and the platform. Most brands start with 12 to 20 posts a month, mixed across formats.\nDo we keep the accounts?|Yes. Pages and ad accounts always stay in your name.\nCan we start with one platform?|Yes. Start where your buyers are and add more when it makes sense.",
+            "price_from": "From ৳15,000 a month",
+            "icon": "strategy",
+            "image": ""
+        },
+        {
+            "id": 2,
+            "slug": "community-management",
+            "title": "Community management",
+            "category": "Social",
+            "tagline": "Every comment and message answered in your voice",
+            "summary": "Inbox, comments and reviews handled with a reply guide and a clear route for urgent cases.",
+            "deliverables": "Reply guide and tone sheet\nDaily inbox and comment care\nOrder and enquiry hand-off\nEscalation path to your team",
+            "overview": "Unanswered messages are lost sales. Our community team replies fast, in your tone, and passes real buying enquiries to your sales team with the details attached.\n\nWe agree response times and a list of topics we answer ourselves and topics we pass to you, such as refunds or complaints that need a decision.",
+            "benefits": "Faster replies|Agreed response windows during working hours.\nFewer lost leads|Buying questions are tagged and passed on the same day.\nSafer reputation|Negative comments are handled calmly and escalated when needed.\nInsight from the inbox|We report the questions customers keep asking.",
+            "process": "Set the voice|Tone, common answers and do-not-say list.\nSet the rules|What we answer and what we pass on.\nRun daily|Monitor comments, messages and reviews.\nReport|Volume, speed and the topics that repeat.",
+            "faq": "Do you reply on WhatsApp?|We can, if your WhatsApp Business account is shared with us.\nWho handles complaints?|We acknowledge and pass them to you with context, so the decision stays yours.\nCan you work weekends?|Extended hours can be added to the plan.",
+            "price_from": "From ৳8,000 a month",
+            "icon": "community",
+            "image": ""
+        },
+        {
+            "id": 3,
+            "slug": "content-marketing",
+            "title": "Content marketing",
+            "category": "Creative",
+            "tagline": "Content that answers questions and earns trust",
+            "summary": "Blogs, guides, captions and email copy planned around what your buyers search for and ask.",
+            "deliverables": "Topic and keyword plan\nArticles and guides\nCaptions and scripts\nEditing and repurposing",
+            "overview": "Good content works twice: it helps people decide, and it gives search engines and social feeds something worth showing. We plan topics from real questions, write in plain language and reuse each piece across channels.\n\nBangla, English or both. Every piece has an owner, a goal and a way to measure it.",
+            "benefits": "Written for buyers|Each piece answers a real question at a real stage of buying.\nOne idea, many formats|An article becomes posts, a short video script and an email.\nConsistent voice|A style guide keeps everything sounding like you.\nMeasured|Reads, clicks and enquiries tracked per piece.",
+            "process": "Research|Questions, keywords and competitor gaps.\nPlan|A topic calendar tied to goals.\nWrite|Drafts, edits and your review.\nPublish and refresh|Release, promote and update.",
+            "faq": "Do you write in Bangla?|Yes, and in English, or both on the same plan.\nWho approves content?|You do. We share drafts before anything is published.\nHow long is an article?|Usually 800 to 1,500 words, depending on the topic.",
+            "price_from": "From ৳12,000 a month",
+            "icon": "content",
+            "image": ""
+        },
+        {
+            "id": 4,
+            "slug": "video-production",
+            "title": "Video and reels",
+            "category": "Creative",
+            "tagline": "Short video built to stop the scroll",
+            "summary": "Hooks, scripts, shoot days and editing for Reels, TikTok and YouTube Shorts.",
+            "deliverables": "Hooks and scripts\nOn-location or studio shoot\nEditing, subtitles and sound\nCover images and posting",
+            "overview": "Vertical video earns the most attention on social right now, and also asks the most of a team. We handle the whole job, from the first line of the script to the final export with subtitles.\n\nShoot days are batched so you give us a few hours and get a month of videos.",
+            "benefits": "Hook first|Every script starts with the reason to keep watching.\nBatch shooting|A few hours of your time covers a month of content.\nPlatform ready|Right ratio, length, captions and sound for each app.\nTested|We compare formats and keep what holds attention.",
+            "process": "Concept|Ideas and scripts you approve.\nShoot|On location or in a simple studio set.\nEdit|Cut, subtitles, sound and cover.\nPublish|Schedule and review watch time.",
+            "faq": "Do we need to appear on camera?|Not always. We can use product shots, voice-over or your team.\nWho owns the footage?|You do, once the project is paid.\nHow many videos per shoot?|Usually 8 to 16 short videos from one day.",
+            "price_from": "From ৳18,000 a month",
+            "icon": "video",
+            "image": ""
+        },
+        {
+            "id": 5,
+            "slug": "graphic-design",
+            "title": "Graphic design and branding",
+            "category": "Creative",
+            "tagline": "A look that people recognise in one glance",
+            "summary": "Logos, brand kits, post templates, ad creatives and print material that all match.",
+            "deliverables": "Brand kit and guidelines\nPost and story templates\nAd creatives\nBrochures, menus and print",
+            "overview": "Consistent design makes every post and ad feel like it came from one confident company. We build a small, flexible kit and then produce what you need on top of it.\n\nYou receive editable source files, so your own team can keep using the system.",
+            "benefits": "Recognisable|Colours, type and layout rules used everywhere.\nFaster production|Templates cut time on every new post.\nAd-ready|Sizes and variants for each platform.\nYours to keep|Source files delivered with the final work.",
+            "process": "Discover|Your audience, competitors and taste.\nDesign|Two directions, one refined.\nSystemise|Templates and a short guide.\nProduce|Ongoing graphics as needed.",
+            "faq": "Do you design logos?|Yes, as a one-time project or as part of a brand kit.\nHow many revisions are included?|Two rounds per piece, more can be agreed.\nCan you do packaging?|We design artwork and coordinate with your printer.",
+            "price_from": "From ৳10,000 a month",
+            "icon": "design",
+            "image": ""
+        },
+        {
+            "id": 6,
+            "slug": "facebook-ads",
+            "title": "Facebook and Instagram ads",
+            "category": "Paid ads",
+            "tagline": "Campaigns that reach buyers and report in sales",
+            "summary": "Meta ads for leads, messages, store sales and app installs with weekly optimisation.",
+            "deliverables": "Account and pixel setup\nAudience and offer testing\nCreative rotation\nWeekly optimisation and report",
+            "overview": "Meta ads reach people across Facebook, Instagram, Messenger and WhatsApp. They work when the offer, creative and audience are tested together and the budget moves toward what sells.\n\nWe set up tracking first so that every report ties spend to enquiries and orders.",
+            "benefits": "Tracked from day one|Pixel and conversion events checked before launch.\nAlways testing|New creatives and audiences every week.\nBudget discipline|Money moves from losers to winners.\nClear reporting|Spend, leads, cost per lead and sales in one view.",
+            "process": "Set up|Tracking, accounts and audiences.\nLaunch|First campaigns with several creatives.\nOptimise|Weekly changes based on results.\nScale|Increase spend where returns hold.",
+            "faq": "Is ad spend included?|No. Ad spend goes to the platform and is listed separately.\nWhich goals can you run?|Leads, messages, website sales, store visits and app installs.\nHow soon do I see results?|Early signals within two weeks. Stable results usually after one to two months.",
+            "price_from": "From ৳12,000 a month + ad spend",
+            "icon": "ads",
+            "image": ""
+        },
+        {
+            "id": 7,
+            "slug": "tiktok-ads",
+            "title": "TikTok ads",
+            "category": "Paid ads",
+            "tagline": "Native video ads that feel like the feed",
+            "summary": "Spark ads, in-feed campaigns and creator content built for TikTok buyers.",
+            "deliverables": "Creative concepts\nSpark ads from creator posts\nCampaign setup and testing\nWeekly report",
+            "overview": "TikTok ads work best when they look like the content people already watch. We build short native videos and test hooks quickly, then put budget behind the winners.\n\nWorks well for fashion, food, beauty, apps and any brand with a visual product.",
+            "benefits": "Native creative|Videos made for the feed, not recycled TV ads.\nQuick testing|Many hooks, fast decisions.\nCreator content|Boost real posts as Spark ads.\nClear costs|Cost per view, click and result reported.",
+            "process": "Concepts|Hooks and scripts.\nProduce|Shoot and edit several versions.\nLaunch|Test small, learn fast.\nScale|Fund the winners.",
+            "faq": "Do I need a TikTok account?|Yes, a business account. We can help set it up.\nWhat budget do I need?|We suggest starting with enough to test several creatives.\nCan you work with creators?|Yes, we handle briefing and tracking.",
+            "price_from": "From ৳12,000 a month + ad spend",
+            "icon": "ads",
+            "image": ""
+        },
+        {
+            "id": 8,
+            "slug": "google-ads",
+            "title": "Google Ads",
+            "category": "Paid ads",
+            "tagline": "Be there when someone is ready to buy",
+            "summary": "Search, Shopping, YouTube and Performance Max campaigns tied to enquiries and sales.",
+            "deliverables": "Keyword and intent research\nSearch and Shopping campaigns\nLanding page guidance\nConversion tracking and reports",
+            "overview": "People who search already want something. Google Ads puts you in front of them at that moment. We build campaigns around buying intent, keep wasted clicks low and connect results to real enquiries.\n\nWe also advise on the landing page, because a good click needs a good page.",
+            "benefits": "High intent traffic|Searches that match what you sell.\nLess waste|Negative keywords and tight match types.\nTracked outcomes|Calls, forms and orders counted.\nTransparent|You can see the account at any time.",
+            "process": "Research|Keywords, competitors and offers.\nBuild|Campaigns, ads and tracking.\nOptimise|Search terms, bids and ads.\nReport|Cost per result and next steps.",
+            "faq": "Do you manage Shopping?|Yes, including product feed clean-up.\nWho owns the account?|You do. We work inside it.\nCan you run YouTube ads?|Yes, as part of the same plan.",
+            "price_from": "From ৳15,000 a month + ad spend",
+            "icon": "target",
+            "image": ""
+        },
+        {
+            "id": 9,
+            "slug": "seo",
+            "title": "SEO",
+            "category": "Search",
+            "tagline": "Traffic that keeps coming after you stop paying",
+            "summary": "Technical fixes, keyword plans and content that bring steady organic visitors from Google.",
+            "deliverables": "Technical audit and fixes\nKeyword and page map\nContent and on-page work\nLinks, local SEO and reports",
+            "overview": "SEO builds slowly and then pays for years. We start by fixing what blocks you, then publish pages for the searches that buy, and measure the visits and enquiries they bring.\n\nLocal SEO for shops and clinics is included when relevant: Google Business Profile, reviews and location pages.",
+            "benefits": "Fix first|Speed, indexing and structure before new content.\nSearch-led content|Pages built from what people really type.\nLocal visibility|Maps, reviews and consistent listings.\nHonest timelines|Most sites need three to six months to show strong gains.",
+            "process": "Audit|Technical, content and competitor review.\nPlan|Keywords mapped to pages.\nBuild|Fixes, new pages and updates.\nGrow|Links, reviews and monthly reporting.",
+            "faq": "How long does SEO take?|Early movement in weeks, strong results usually in three to six months.\nDo you guarantee page one?|No one honestly can. We commit to the work and report on rankings and traffic.\nDo you do local SEO?|Yes, including Google Business Profile.",
+            "price_from": "From ৳15,000 a month",
+            "icon": "search",
+            "image": ""
+        },
+        {
+            "id": 10,
+            "slug": "influencer-marketing",
+            "title": "Influencer marketing",
+            "category": "Growth",
+            "tagline": "Creators who fit your buyers",
+            "summary": "Shortlist, brief, contract and track creators so you pay for results and not just posts.",
+            "deliverables": "Creator shortlist and vetting\nBriefs and contracts\nContent approval\nResult tracking",
+            "overview": "The right creator makes your offer feel trusted. We choose by audience fit and past engagement, brief them clearly and track the traffic and sales that follow.\n\nCreator posts can also be turned into ads, so the content keeps working after the first week.",
+            "benefits": "Fit over follower count|Audience and engagement checked before we shortlist.\nClear briefs|Creators know what to say and what to avoid.\nTracked links|Codes and links show real results.\nReusable content|Rights agreed for ads when needed.",
+            "process": "Find|Shortlist and vet creators.\nBrief|Goals, message and deliverables.\nLaunch|Posts approved and scheduled.\nMeasure|Clicks, codes and sales.",
+            "faq": "How do you pick creators?|By audience match, engagement quality and content style.\nDo you handle payment?|We can coordinate contracts and payment on your behalf.\nCan we use their content in ads?|Yes, if agreed in the contract.",
+            "price_from": "From ৳20,000 per campaign",
+            "icon": "influencer",
+            "image": ""
+        },
+        {
+            "id": 11,
+            "slug": "web-development",
+            "title": "Web development",
+            "category": "Web",
+            "tagline": "Fast sites built to turn visitors into customers",
+            "summary": "Business websites, landing pages and online stores built for speed, search and conversion.",
+            "deliverables": "Design and development\nMobile-first build\nBasic SEO and analytics\nHosting and handover",
+            "overview": "Your website is where every ad and post lands. A slow or confusing page throws that traffic away. We build clean, fast sites with a clear offer and tracking on every step.\n\nWe use modern tools, keep content editable by your team and stay on after launch for fixes and updates.",
+            "benefits": "Fast|Pages that load quickly on mobile data.\nBuilt to convert|Clear offer, proof and a short path to contact.\nEasy to edit|Update text, images and products without a developer.\nReady for ads and SEO|Tracking and structure set up from day one.",
+            "process": "Brief|Goals, pages and content.\nDesign|Layouts you approve.\nBuild|Development and testing.\nLaunch|Go live, train your team, monitor.",
+            "faq": "How long does a website take?|A landing page takes about one to two weeks. A business site usually three to six weeks.\nDo you build online stores?|Yes, with local payment and delivery options.\nIs hosting included?|We can arrange it, or work with your existing host.",
+            "price_from": "From ৳25,000 one time",
+            "icon": "web",
+            "image": ""
+        },
+        {
+            "id": 12,
+            "slug": "whatsapp-email-marketing",
+            "title": "WhatsApp and email marketing",
+            "category": "Growth",
+            "tagline": "Reach people who already know you",
+            "summary": "Broadcasts, flows and newsletters that bring past customers back and move new leads to a decision.",
+            "deliverables": "List and consent setup\nBroadcast and newsletter design\nAutomated follow-up flows\nOpen and sales reporting",
+            "overview": "Your existing contacts are your cheapest source of sales. We help you collect them properly and message them with offers that feel useful, at a pace that does not annoy.\n\nFlows send the right message after a visit, a purchase or a silence, without anyone pressing send each time.",
+            "benefits": "Consent first|Clean lists and clear opt-in.\nAutomated|Welcome, abandoned cart and win-back flows.\nPersonal|Messages based on what people did.\nMeasured|Opens, clicks and revenue per message.",
+            "process": "Set up|Lists, tools and consent.\nDesign|Templates and message plans.\nAutomate|Flows triggered by behaviour.\nImprove|Test subjects, timing and offers.",
+            "faq": "Is WhatsApp marketing allowed?|Yes, with consent and through the official business tools.\nWhich email tool do you use?|We work with the tool you already have or suggest one.\nHow often should we send?|Usually weekly or fortnightly, based on your audience.",
+            "price_from": "From ৳10,000 a month",
+            "icon": "mail",
+            "image": ""
+        }
+    ],
+    "industries": [
+        {
+            "id": 1,
+            "slug": "ecommerce",
+            "title": "E-commerce",
+            "summary": "Social proof, retargeting and a fast checkout for online stores.",
+            "overview": "Online shoppers compare quickly and leave quickly. The brands that win make the product easy to see, easy to trust and easy to buy.\n\nWe combine social content, catalogue ads, retargeting and conversion fixes on the store.",
+            "challenges": "Cart abandonment|Many visitors add to cart and leave.\nRising ad costs|The same audience gets expensive over time.\nWeak repeat sales|One-time buyers do not return.",
+            "playbook": "Catalogue and dynamic ads\nShort product videos\nRetargeting for cart and product viewers\nWhatsApp and email win-back",
+            "service_slugs": "social-media-marketing,facebook-ads,google-ads,whatsapp-email-marketing",
+            "icon": "target",
+            "image": ""
+        },
+        {
+            "id": 2,
+            "slug": "real-estate",
+            "title": "Real estate",
+            "summary": "Qualified buyer leads and site visit bookings for developers and agents.",
+            "overview": "Property buyers take time and want reassurance. They need to see the project, the developer and proof of delivery before they call.\n\nWe generate leads, filter them and help your sales team book visits.",
+            "challenges": "Low quality leads|Many enquiries are not serious buyers.\nLong decision time|Buyers research for months.\nTrust|Buyers want proof of delivery.",
+            "playbook": "Project video tours\nLead forms with qualifying questions\nRetargeting for site visitors\nWeekly lead quality report",
+            "service_slugs": "facebook-ads,video-production,web-development,seo",
+            "icon": "target",
+            "image": ""
+        },
+        {
+            "id": 3,
+            "slug": "healthcare",
+            "title": "Healthcare",
+            "summary": "Patient trust and appointment bookings, handled with care and compliance.",
+            "overview": "Health content needs accuracy and calm. People want clear answers and a simple way to book.\n\nWe build trust with expert content, local search visibility and ads that follow platform health rules.",
+            "challenges": "Trust and accuracy|Content must be correct and careful.\nLocal search|Patients look for the nearest provider.\nPlatform rules|Health ads have strict policies.",
+            "playbook": "Expert-led educational content\nGoogle Business Profile and reviews\nAppointment booking page\nCompliant ad creatives",
+            "service_slugs": "content-marketing,seo,google-ads,social-media-marketing",
+            "icon": "community",
+            "image": ""
+        },
+        {
+            "id": 4,
+            "slug": "education",
+            "title": "Education",
+            "summary": "Admission enquiries and enrolment for schools, colleges and training centres.",
+            "overview": "Students and parents compare many options. Success comes from showing results, campus life and a clear next step.\n\nWe run seasonal campaigns, student stories and follow-up to move enquiries to admissions.",
+            "challenges": "Short admission windows|Demand peaks at certain times.\nParents and students|Two audiences with different questions.\nLead follow-up|Enquiries go cold quickly.",
+            "playbook": "Seasonal admission campaigns\nStudent and alumni stories\nLead forms and WhatsApp follow-up\nOpen day promotion",
+            "service_slugs": "facebook-ads,video-production,whatsapp-email-marketing,social-media-marketing",
+            "icon": "content",
+            "image": ""
+        },
+        {
+            "id": 5,
+            "slug": "restaurants",
+            "title": "Restaurants and food",
+            "summary": "Footfall, delivery orders and a feed that makes people hungry.",
+            "overview": "Food sells with the eyes. Fresh photos and videos, local targeting and timely offers bring both walk-ins and delivery orders.\n\nWe make the content and run the ads for lunch, dinner and weekend peaks.",
+            "challenges": "Competition nearby|Many options within a few minutes.\nOff-peak hours|Quiet times need a reason to visit.\nDelivery app fees|Own orders keep more margin.",
+            "playbook": "Food reels and photography\nLocal radius ads\nOffers for slow hours\nOwn ordering through WhatsApp",
+            "service_slugs": "video-production,social-media-marketing,facebook-ads,influencer-marketing",
+            "icon": "video",
+            "image": ""
+        },
+        {
+            "id": 6,
+            "slug": "fashion-beauty",
+            "title": "Fashion and beauty",
+            "summary": "Visual storytelling, creator content and drops that sell out.",
+            "overview": "Fashion and beauty buyers follow people, not logos. Creators, styling and a consistent look decide what gets bought.\n\nWe plan launches, work with creators and retarget those who looked but did not buy.",
+            "challenges": "Fast trends|Content ages quickly.\nReturn rates|Wrong size or colour hurts margins.\nLoyalty|Buyers switch brands easily.",
+            "playbook": "Launch calendars and drops\nCreator partnerships\nTikTok and Instagram ads\nReviews and user content",
+            "service_slugs": "influencer-marketing,tiktok-ads,graphic-design,social-media-marketing",
+            "icon": "influencer",
+            "image": ""
+        },
+        {
+            "id": 7,
+            "slug": "fintech",
+            "title": "Fintech and finance",
+            "summary": "Trust-first acquisition for apps, loans, investment and insurance.",
+            "overview": "Money decisions need trust. People look for proof, clear terms and a safe feeling before they share details.\n\nWe build credibility with plain explanations, then drive installs or applications with tested ads.",
+            "challenges": "Trust barrier|People hesitate to share personal data.\nRegulation|Claims must be careful and accurate.\nActivation|Installs do not always become users.",
+            "playbook": "Explainer content and FAQs\nApp install and lead campaigns\nLanding pages with clear terms\nRetargeting to complete applications",
+            "service_slugs": "google-ads,facebook-ads,content-marketing,web-development",
+            "icon": "report",
+            "image": ""
+        },
+        {
+            "id": 8,
+            "slug": "fmcg",
+            "title": "FMCG and retail",
+            "summary": "Reach, trial and shelf pull for everyday products.",
+            "overview": "Everyday products win on awareness, availability and a reason to try. Reach and repetition matter, and so does proof in stores.\n\nWe combine broad social reach, creators and local promotions that point to where the product is sold.",
+            "challenges": "Low attention|Products are bought in seconds.\nRetail dependence|Sales happen offline.\nPrice comparison|Shoppers switch for small savings.",
+            "playbook": "Reach and video campaigns\nCreator tastings and reviews\nStore locator and offers\nSeasonal and festival campaigns",
+            "service_slugs": "social-media-marketing,influencer-marketing,video-production,facebook-ads",
+            "icon": "strategy",
+            "image": ""
+        }
+    ],
+    "plans": [
+        {
+            "id": 1,
+            "grp": "Social media",
+            "name": "Starter",
+            "price": "৳15,000",
+            "period": "/ month",
+            "tagline": "For small brands starting to post with a plan.",
+            "features": "12 designed posts a month\n2 short videos or reels\nContent calendar and approvals\nBasic community replies\nMonthly report",
+            "badge": "",
+            "highlight": "No",
+            "cta": "Choose Starter"
+        },
+        {
+            "id": 2,
+            "grp": "Social media",
+            "name": "Growth",
+            "price": "৳35,000",
+            "period": "/ month",
+            "tagline": "For brands that want steady content and real engagement.",
+            "features": "20 posts and stories a month\n6 short videos or reels\nCommunity management in work hours\nMonthly shoot day (up to 2 hours)\nCompetitor tracking\nMonthly review call",
+            "badge": "Most chosen",
+            "highlight": "Yes",
+            "cta": "Choose Growth"
+        },
+        {
+            "id": 3,
+            "grp": "Social media",
+            "name": "Scale",
+            "price": "৳75,000",
+            "period": "/ month",
+            "tagline": "For brands running several channels at pace.",
+            "features": "30+ posts and stories a month\n12 short videos or reels\nExtended community hours\nTwo shoot days a month\nCreator coordination\nWeekly report and call",
+            "badge": "",
+            "highlight": "No",
+            "cta": "Choose Scale"
+        },
+        {
+            "id": 4,
+            "grp": "Paid ads",
+            "name": "Launch",
+            "price": "৳12,000",
+            "period": "/ month + ad spend",
+            "tagline": "Get your first campaigns tested and tracked.",
+            "features": "One platform (Meta or Google)\nTracking and pixel setup\nUp to 4 creatives a month\nWeekly optimisation\nMonthly report",
+            "badge": "",
+            "highlight": "No",
+            "cta": "Choose Launch"
+        },
+        {
+            "id": 5,
+            "grp": "Paid ads",
+            "name": "Grow",
+            "price": "৳25,000",
+            "period": "/ month + ad spend",
+            "tagline": "Run and scale across two platforms.",
+            "features": "Two platforms\nAudience and offer testing\nUp to 10 creatives a month\nRetargeting setup\nBi-weekly reporting call",
+            "badge": "Most chosen",
+            "highlight": "Yes",
+            "cta": "Choose Grow"
+        },
+        {
+            "id": 6,
+            "grp": "Paid ads",
+            "name": "Dominate",
+            "price": "৳50,000",
+            "period": "/ month + ad spend",
+            "tagline": "Full-funnel paid media with senior oversight.",
+            "features": "Three or more platforms\nFull-funnel strategy\nCreative production support\nCRM and sales tracking\nWeekly strategy call",
+            "badge": "",
+            "highlight": "No",
+            "cta": "Choose Dominate"
+        },
+        {
+            "id": 7,
+            "grp": "Website and SEO",
+            "name": "Landing page",
+            "price": "৳25,000",
+            "period": "one time",
+            "tagline": "One page built to convert ad and social traffic.",
+            "features": "One custom landing page\nMobile-first design\nForm and WhatsApp button\nAnalytics and tracking\nTwo revision rounds",
+            "badge": "",
+            "highlight": "No",
+            "cta": "Choose Landing page"
+        },
+        {
+            "id": 8,
+            "grp": "Website and SEO",
+            "name": "Business site",
+            "price": "৳60,000",
+            "period": "one time",
+            "tagline": "A complete site for a growing company.",
+            "features": "Up to 8 pages\nCustom design\nBasic SEO setup\nBlog and CMS\nSpeed and security checks\n30 days of support",
+            "badge": "Most chosen",
+            "highlight": "Yes",
+            "cta": "Choose Business site"
+        },
+        {
+            "id": 9,
+            "grp": "Website and SEO",
+            "name": "Online store",
+            "price": "৳120,000",
+            "period": "one time",
+            "tagline": "A store with payments, delivery and a clean checkout.",
+            "features": "Product catalogue\nLocal payment options\nDelivery and order flow\nSEO-ready product pages\nTraining for your team\n60 days of support",
+            "badge": "",
+            "highlight": "No",
+            "cta": "Choose Online store"
+        }
+    ],
+    "cases": [
+        {
+            "id": 1,
+            "slug": "fashion-drop-sell-out",
+            "client": "Demo Brand A",
+            "industry": "Fashion",
+            "title": "Turning a quiet page into a weekly drop that sells out",
+            "summary": "A fashion label moved from random posting to a weekly drop system with creators and retargeting.",
+            "challenge": "The page had followers but sales came only from occasional discounts. Posts had no schedule, no tracking and no link to the store.",
+            "approach": "Built a weekly drop calendar with teaser, launch and last-call posts\nAdded six creators with tracked codes\nRetargeted profile visitors and cart viewers\nMoved budget to the best two creatives each week",
+            "results": "+310%|profile visits (sample)\n4.1x|ad return (sample)\nSold out|three of the first five drops (sample)",
+            "metric1_value": "+310%",
+            "metric1_label": "profile visits (sample)",
+            "metric2_value": "4.1x",
+            "metric2_label": "ad return (sample)",
+            "image": "",
+            "color": "pink"
+        },
+        {
+            "id": 2,
+            "slug": "restaurant-reels-bookings",
+            "client": "Sample Foods",
+            "industry": "Restaurant",
+            "title": "One reel format that filled weekday tables",
+            "summary": "A restaurant used one repeatable reel format to lift weekday bookings.",
+            "challenge": "Weekends were full but weekdays were quiet, and previous posts were photos with no clear reason to visit.",
+            "approach": "Tested three reel formats and kept the best\nPosted behind-the-scenes cooking three times a week\nRan local ads with a weekday offer\nAdded a booking button through WhatsApp",
+            "results": "1.8M|video views (sample)\n+64%|weekday bookings (sample)\n38%|of bookings from reels (sample)",
+            "metric1_value": "1.8M",
+            "metric1_label": "video views (sample)",
+            "metric2_value": "+64%",
+            "metric2_label": "bookings (sample)",
+            "image": "",
+            "color": "yellow"
+        },
+        {
+            "id": 3,
+            "slug": "software-linkedin-leads",
+            "client": "Example Tech",
+            "industry": "Software",
+            "title": "LinkedIn content that opened sales conversations",
+            "summary": "A B2B software company turned founder posts and ads into qualified demo requests.",
+            "challenge": "The sales team needed qualified demos but ads brought low-quality form fills.",
+            "approach": "Wrote founder-led posts around customer problems\nRan LinkedIn lead forms with qualifying questions\nRetargeted engaged viewers with case studies\nShared weekly lead quality with sales",
+            "results": "126|qualified leads (sample)\n-38%|cost per lead (sample)\n22%|demo to trial rate (sample)",
+            "metric1_value": "126",
+            "metric1_label": "qualified leads (sample)",
+            "metric2_value": "-38%",
+            "metric2_label": "cost per lead (sample)",
+            "image": "",
+            "color": "mint"
+        },
+        {
+            "id": 4,
+            "slug": "travel-creator-trip",
+            "client": "Mock Travel",
+            "industry": "Travel",
+            "title": "A creator trip that sold the off season",
+            "summary": "A travel agency used a creator trip to fill packages in a slow season.",
+            "challenge": "The agency relied on discounts in the off season and had little social proof.",
+            "approach": "Chose five creators matched to the target travellers\nPlanned a themed trip with shareable moments\nTurned the best posts into ads\nTracked enquiries by creator link",
+            "results": "52|creator posts (sample)\n2.7x|enquiries (sample)\n31%|booked after first call (sample)",
+            "metric1_value": "52",
+            "metric1_label": "creator posts (sample)",
+            "metric2_value": "2.7x",
+            "metric2_label": "enquiries (sample)",
+            "image": "",
+            "color": "blue"
+        },
+        {
+            "id": 5,
+            "slug": "clinic-local-seo",
+            "client": "Demo Clinic",
+            "industry": "Healthcare",
+            "title": "Local search that filled the appointment book",
+            "summary": "A clinic became easy to find on Google Maps and booked more patients online.",
+            "challenge": "The clinic did not appear for nearby searches and the website had no booking option.",
+            "approach": "Optimised the Google Business Profile and collected reviews\nWrote service pages for the searches patients use\nFixed site speed and added online booking\nRan a small search ads test for new services",
+            "results": "+120%|organic visits (sample)\n2.3x|appointment requests (sample)\n4.8|average review score (sample)",
+            "metric1_value": "+120%",
+            "metric1_label": "organic visits (sample)",
+            "metric2_value": "2.3x",
+            "metric2_label": "appointment requests (sample)",
+            "image": "",
+            "color": "pink"
+        },
+        {
+            "id": 6,
+            "slug": "store-redesign-conversion",
+            "client": "Test Retail",
+            "industry": "E-commerce",
+            "title": "A faster store that turned visitors into buyers",
+            "summary": "An online store rebuilt its pages and checkout, then pointed ads at them.",
+            "challenge": "Traffic was fine but few visitors bought. The site was slow and checkout had too many steps.",
+            "approach": "Rebuilt product pages with clear photos and proof\nCut checkout to fewer steps and added local payments\nSet up purchase tracking for every campaign\nRelaunched catalogue and retargeting ads",
+            "results": "3.1x|conversion rate (sample)\n-1.4s|page load time (sample)\n+78%|monthly orders (sample)",
+            "metric1_value": "3.1x",
+            "metric1_label": "conversion rate (sample)",
+            "metric2_value": "+78%",
+            "metric2_label": "monthly orders (sample)",
+            "image": "",
+            "color": "yellow"
+        }
+    ],
+    "steps": [
+        {
+            "id": 1,
+            "title": "Listen and audit",
+            "detail": "We study your pages, competitors and past ads, then agree on one goal that matters.",
+            "duration": "Week 1"
+        },
+        {
+            "id": 2,
+            "title": "Plan the calendar",
+            "detail": "Content pillars, posting rhythm, ad budget and who approves what.",
+            "duration": "Week 2"
+        },
+        {
+            "id": 3,
+            "title": "Produce and publish",
+            "detail": "Shoot, design, write, schedule and answer the audience daily.",
+            "duration": "Week 3 onward"
+        },
+        {
+            "id": 4,
+            "title": "Measure and scale",
+            "detail": "Keep what works, drop what does not and move budget to winners.",
+            "duration": "Every month"
+        }
+    ],
+    "channels": [
+        {
+            "id": 1,
+            "name": "Facebook",
+            "cost_per_1000": 110,
+            "engagement_rate": 3.1,
+            "click_rate": 1.2
+        },
+        {
+            "id": 2,
+            "name": "Instagram",
+            "cost_per_1000": 140,
+            "engagement_rate": 4.4,
+            "click_rate": 0.9
+        },
+        {
+            "id": 3,
+            "name": "TikTok",
+            "cost_per_1000": 90,
+            "engagement_rate": 6.2,
+            "click_rate": 0.8
+        },
+        {
+            "id": 4,
+            "name": "LinkedIn",
+            "cost_per_1000": 650,
+            "engagement_rate": 2.3,
+            "click_rate": 0.6
+        },
+        {
+            "id": 5,
+            "name": "YouTube",
+            "cost_per_1000": 180,
+            "engagement_rate": 2,
+            "click_rate": 0.7
+        }
+    ],
+    "duties": [
+        {
+            "id": 1,
+            "stage": "Plan",
+            "we_do": "Research, strategy, calendar and targets.",
+            "you_do": "Business goals and final sign off."
+        },
+        {
+            "id": 2,
+            "stage": "Create",
+            "we_do": "Ideas, shoots, editing, design and copy.",
+            "you_do": "Product facts and access to your people or place."
+        },
+        {
+            "id": 3,
+            "stage": "Publish",
+            "we_do": "Scheduling, replies, ads and creator outreach.",
+            "you_do": "Answers only you can give, such as refunds."
+        },
+        {
+            "id": 4,
+            "stage": "Report",
+            "we_do": "Monthly results, lessons and next steps.",
+            "you_do": "The decision to keep, change or expand."
+        }
+    ],
+    "features": [
+        {
+            "id": 1,
+            "title": "One team, no handoffs",
+            "detail": "Strategist, designer, editor and ad buyer work from the same board."
+        },
+        {
+            "id": 2,
+            "title": "Reports you can read",
+            "detail": "Every month ends with what happened, why, and what we do next."
+        },
+        {
+            "id": 3,
+            "title": "You own your accounts",
+            "detail": "Pages, ad accounts and files stay in your name."
+        },
+        {
+            "id": 4,
+            "title": "Bangla first, global ready",
+            "detail": "Content written the way your audience actually talks."
+        },
+        {
+            "id": 5,
+            "title": "Flexible plans",
+            "detail": "Start with one service and add more when it earns its place."
+        },
+        {
+            "id": 6,
+            "title": "Fast approvals",
+            "detail": "Preview and approve the whole month in one place."
+        }
+    ],
+    "team": [
+        {
+            "id": 1,
+            "name": "Team member one",
+            "role": "Strategy lead",
+            "image": "",
+            "profile_url": ""
+        },
+        {
+            "id": 2,
+            "name": "Team member two",
+            "role": "Creative director",
+            "image": "",
+            "profile_url": ""
+        },
+        {
+            "id": 3,
+            "name": "Team member three",
+            "role": "Paid media lead",
+            "image": "",
+            "profile_url": ""
+        },
+        {
+            "id": 4,
+            "name": "Team member four",
+            "role": "Community manager",
+            "image": "",
+            "profile_url": ""
+        }
+    ],
+    "testimonials": [
+        {
+            "id": 1,
+            "quote": "Sample review: describe the problem the client had before working with you.",
+            "name": "Client name",
+            "company": "Company",
+            "rating": 5,
+            "image": ""
+        },
+        {
+            "id": 2,
+            "quote": "Sample review: describe what changed after the first three months.",
+            "name": "Client name",
+            "company": "Company",
+            "rating": 5,
+            "image": ""
+        },
+        {
+            "id": 3,
+            "quote": "Sample review: describe how your team communicates and delivers.",
+            "name": "Client name",
+            "company": "Company",
+            "rating": 5,
+            "image": ""
+        },
+        {
+            "id": 4,
+            "quote": "Sample review: add a result the client has agreed to share.",
+            "name": "Client name",
+            "company": "Company",
+            "rating": 5,
+            "image": ""
+        }
+    ],
+    "posts": [
+        {
+            "id": 1,
+            "slug": "first-line-that-stops-the-thumb",
+            "title": "How to write a first line that stops the thumb",
+            "category": "Content",
+            "excerpt": "A simple way to plan hooks before you shoot anything.",
+            "body": "The first second decides whether anyone watches the second. Plan the hook before you plan the rest.\n\n## Start with the viewer\n\nWrite down who the video is for and what they want right now. Your first line should speak to that, not to your brand.\n\n## Three hooks that work\n\nA question they already ask, a result they want, or a mistake they are making. Test all three on the same idea and keep the one that holds attention.\n\n## Check it\n\nRead the line out loud. If it takes more than two seconds, cut it.",
+            "published": "Dec 1, 2026",
+            "image": ""
+        },
+        {
+            "id": 2,
+            "slug": "check-before-boosting-a-post",
+            "title": "What to check before boosting a post",
+            "category": "Paid ads",
+            "excerpt": "Goal, audience, creative and tracking, in that order.",
+            "body": "A boost button makes spending easy and learning hard. A short checklist protects your budget.\n\n## Goal first\n\nDecide whether you want messages, visits or sales. The goal controls everything after.\n\n## Audience\n\nStart with people who already know you, then add a narrow cold audience.\n\n## Creative and tracking\n\nUse a post that already earns attention. Make sure clicks land somewhere that can be measured.",
+            "published": "Nov 28, 2026",
+            "image": ""
+        },
+        {
+            "id": 3,
+            "slug": "reply-guide-for-your-inbox",
+            "title": "Building a reply guide for your inbox",
+            "category": "Community",
+            "excerpt": "Set the tone and the escalation path once.",
+            "body": "A reply guide saves time and keeps your brand voice steady, even when different people answer.\n\n## What goes in it\n\nYour tone, ten common questions with approved answers, and a list of topics to pass to a manager.\n\n## Response times\n\nAgree a target, such as the first reply within an hour during work hours, and measure it.\n\n## Review monthly\n\nAdd new questions, remove old ones and share what customers keep asking.",
+            "published": "Nov 20, 2026",
+            "image": ""
+        },
+        {
+            "id": 4,
+            "slug": "best-time-to-post",
+            "title": "Finding your best time to post",
+            "category": "Social media",
+            "excerpt": "Use your own data instead of a generic chart.",
+            "body": "Generic best-time charts are a starting point, not an answer. Your audience has its own rhythm.\n\n## Look at your insights\n\nCheck when your followers are active and when your past posts earned the most reach.\n\n## Run a simple test\n\nPost similar content at two different times for two weeks and compare results.\n\n## Keep it consistent\n\nOnce you find a window, keep it long enough for the audience to expect you.",
+            "published": "Nov 12, 2026",
+            "image": ""
+        },
+        {
+            "id": 5,
+            "slug": "local-seo-basics",
+            "title": "Local SEO basics for shops and clinics",
+            "category": "SEO",
+            "excerpt": "Get found on Google Maps by people nearby.",
+            "body": "Local search is often the fastest SEO win for a business with a physical location.\n\n## Claim your profile\n\nCreate and verify your Google Business Profile. Fill every field and add real photos.\n\n## Collect reviews\n\nAsk happy customers for honest reviews and reply to each one.\n\n## Keep details consistent\n\nUse the same name, address and phone number everywhere online.",
+            "published": "Nov 5, 2026",
+            "image": ""
+        },
+        {
+            "id": 6,
+            "slug": "what-a-landing-page-needs",
+            "title": "What a landing page needs to convert",
+            "category": "Web",
+            "excerpt": "One goal, one message, one clear next step.",
+            "body": "A landing page has one job. Everything on it should help the visitor take one action.\n\n## A clear promise\n\nSay what you offer and for whom in the first screen.\n\n## Proof\n\nAdd reviews, numbers or logos near the action button.\n\n## A short path\n\nAsk only for what you need. Every extra field loses people.",
+            "published": "Oct 28, 2026",
+            "image": ""
+        }
+    ],
+    "faqs": [
+        {
+            "id": 1,
+            "topic": "General",
+            "question": "Which platforms do you work on?",
+            "answer": "Facebook, Instagram, TikTok, LinkedIn and YouTube. We start with the ones your buyers use."
+        },
+        {
+            "id": 2,
+            "topic": "General",
+            "question": "Which services do you offer besides social media?",
+            "answer": "Paid ads, SEO, video, design, web development, influencer marketing and WhatsApp or email marketing. See the Services page."
+        },
+        {
+            "id": 3,
+            "topic": "General",
+            "question": "How long before we see results?",
+            "answer": "Reply times and consistency improve in the first weeks. Sales effects usually need a few months of testing."
+        },
+        {
+            "id": 4,
+            "topic": "General",
+            "question": "Can you work with our in-house team?",
+            "answer": "Yes. We can run everything or only the parts your team cannot cover."
+        },
+        {
+            "id": 5,
+            "topic": "General",
+            "question": "Do you guarantee results?",
+            "answer": "No one can honestly guarantee social results. We commit to agreed goals and open reporting."
+        },
+        {
+            "id": 6,
+            "topic": "General",
+            "question": "Do you provide reports?",
+            "answer": "Yes. A monthly report ties activity to the goal we agreed, and ends with decisions for the next month."
+        },
+        {
+            "id": 7,
+            "topic": "Pricing",
+            "question": "Is ad spend included in the fee?",
+            "answer": "No. Ad spend is paid to the platform and listed separately in your proposal."
+        },
+        {
+            "id": 8,
+            "topic": "Pricing",
+            "question": "Is there a contract?",
+            "answer": "Plans run month to month after a short first term. We explain the terms before you sign."
+        },
+        {
+            "id": 9,
+            "topic": "Pricing",
+            "question": "Can I mix services from different plans?",
+            "answer": "Yes. Most clients start with social media and add ads or web later. We build one proposal for the mix."
+        },
+        {
+            "id": 10,
+            "topic": "Pricing",
+            "question": "How do I pay?",
+            "answer": "By bank transfer or mobile banking. Monthly plans are invoiced at the start of each month."
+        }
+    ],
+    "budgets": [
+        {
+            "id": 1,
+            "label": "Under ৳30,000 a month"
+        },
+        {
+            "id": 2,
+            "label": "৳30,000 to ৳80,000"
+        },
+        {
+            "id": 3,
+            "label": "৳80,000 to ৳2,00,000"
+        },
+        {
+            "id": 4,
+            "label": "Above ৳2,00,000"
+        }
+    ],
+    "socials": [
+        {
+            "id": 1,
+            "name": "Facebook",
+            "url": "https://facebook.com"
+        },
+        {
+            "id": 2,
+            "name": "Instagram",
+            "url": "https://instagram.com"
+        },
+        {
+            "id": 3,
+            "name": "LinkedIn",
+            "url": "https://linkedin.com"
+        },
+        {
+            "id": 4,
+            "name": "YouTube",
+            "url": "https://youtube.com"
+        }
+    ]
+}
